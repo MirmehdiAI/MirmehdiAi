@@ -32,7 +32,9 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract source
-        run: unzip -q MirmehdiAI-Android-source.zip -d source
+        run: |
+  ZIP=$(find . -maxdepth 2 -iname "MirmehdiAI-Android-source*.zip" | head -n 1)
+  unzip -q "$ZIP" -d source
 
       - name: Build APK
         working-directory: source/MirmehdiAI-Android
