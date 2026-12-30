@@ -1,4 +1,4 @@
-name: Build MirmehdiAI APK v2
+name: Build MirmehdiAI APK v1
 
 on:
   workflow_dispatch:
